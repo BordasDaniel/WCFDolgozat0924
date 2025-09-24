@@ -1,0 +1,5 @@
+Id;Name;Age;AverageScore
+1;John Doe;20;85,5
+2;Jane Smith;22;90,0
+3;Sam Brown;19;78,0
+4;Lisa White;21;92,5
